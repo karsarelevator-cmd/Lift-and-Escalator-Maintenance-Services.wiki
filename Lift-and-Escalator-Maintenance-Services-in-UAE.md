@@ -10,6 +10,7 @@ Regular maintenance may include:
 * Identification of unusual noises, vibrations, and performance issues
 * Preventive servicing and fault diagnosis
 * Repair recommendations and operational checks
+
 Maintenance requirements should follow manufacturer guidance, equipment condition, usage patterns, and applicable safety standards.
 ## Maintenance for Residential and Commercial Properties
 Different buildings have different transportation needs. Residential towers require dependable passenger lifts, while shopping malls, hotels, and commercial facilities may depend on multiple lifts and escalators throughout the day.
